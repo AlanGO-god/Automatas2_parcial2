@@ -1,0 +1,7 @@
+services:
+  antlr:
+    build: .
+    container_name: antlr
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
